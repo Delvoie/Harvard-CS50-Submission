@@ -1,0 +1,21 @@
+If songs.db contains the top 100 songs of one listener from 2018, how would you characterize their audio aura?
+
+Based on calculating the average energy, valence, and danceability of the top 100 songs, the listener's audio aura would likely be characterized as energetic and upbeat. The songs from 2018's top 100 most-streamed tracks on Spotify typically include popular hip-hop, pop, and dance music, which tend to have higher energy, danceability, and valence values. This would suggest a listener who enjoys lively, positive, and danceable music.
+
+Hypothesize about why the way you've calculated this aura might not be very representative of the listener. What better ways of calculating this aura would you propose?
+
+Simply averaging the values across all top 100 songs has several limitations:
+
+1. Equal weighting: This method treats all 100 songs equally, even though a listener might have played their #1 song hundreds of times more than their #100 song. A better approach would be to weight each song by actual play count or listening time.
+
+2. Outliers: A few songs with extreme values could skew the average. Using median values or removing outliers might give a more representative picture of the listener's typical preferences.
+
+3. Temporal changes: Musical tastes can evolve throughout the year. Calculating separate auras for different time periods (e.g., quarterly) could reveal how preferences changed over time.
+
+4. Context matters: The same person might listen to energetic music while working out but calm music while studying. Analyzing songs by listening context (time of day, activity, location) would provide more nuanced insights.
+
+5. Only three metrics: Energy, valence, and danceability don't capture all aspects of musical preference. Including other attributes like tempo, acousticness, instrumentalness, and genre could create a more complete audio profile.
+
+6. Top 100 only: Looking only at the top songs ignores the diversity of music a person explores. Analyzing the full listening history, including less-frequently played songs, might reveal broader musical interests.
+
+A better approach might combine weighted averages based on play count, cluster songs into distinct mood categories, and analyze listening patterns across different contexts and time periods.

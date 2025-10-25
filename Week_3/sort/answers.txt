@@ -1,0 +1,11 @@
+sort1 uses: bubble sort
+
+How do you know?: It takes much longer on sorted data (2.20s) compared to random (0.13s) or reversed (0.11s) data. This is characteristic of bubble sort without optimization, as it still checks all pairs even when the data is already sorted.
+
+sort2 uses: merge sort
+
+How do you know?: It has relatively consistent performance across all input types (around 0.12-0.14s for random and reversed), which is characteristic of merge sort's O(n log n) complexity that doesn't vary much based on input order.
+
+sort3 uses: selection sort
+
+How do you know?: It shows varying performance but slower overall, with sorted data taking longer (3.86s), random taking moderate time (1.83s), and reversed being fastest (0.12s). This pattern suggests selection sort, which always makes the same number of comparisons but the time can vary based on swap operations and cache performance.

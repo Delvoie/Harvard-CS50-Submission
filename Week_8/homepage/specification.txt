@@ -1,0 +1,83 @@
+HOMEPAGE SPECIFICATION
+======================
+
+10 DISTINCT HTML TAGS USED:
+1. <nav> - Used for creating the navigation bar on all pages
+2. <header> - Used for the hero section on the home page
+3. <main> - Used to wrap the primary content on all pages
+4. <section> - Used to organize content into distinct sections
+5. <article> - Used on the About page to semantically mark the main content
+6. <footer> - Used for the footer on all pages
+7. <form> - Used on the Contact page for the contact form
+8. <address> - Used on the Contact page to display contact information
+9. <blockquote> - Used on the About page for the goals quote
+10. <details> - Used on the Projects page for expandable project information
+
+ADDITIONAL HTML TAGS (beyond the 10 required):
+- <h1>, <h2>, <h3>, <h4>, <h5> - Various heading levels throughout
+- <p> - Paragraphs throughout all pages
+- <ul>, <ol>, <li> - Lists on About and Contact pages
+- <a> - Links throughout for navigation and external references
+- <button> - Interactive buttons on Home, Projects, and Contact pages
+- <div> - Container elements throughout
+- <select>, <option>, <input>, <textarea>, <label> - Form elements on Contact page
+- <small> - Footer timestamp on Home page
+- <summary> - Used with details tag on Projects page
+
+5 CSS PROPERTIES USED:
+1. font-family - Applied to body to set the font for the entire website
+2. background-color - Used on body, hero section, and footer
+3. padding - Used on hero section, buttons, cards, and other elements
+4. margin - Used on various elements for spacing (hero section, cards, etc.)
+5. box-shadow - Applied to cards to create depth and elevation effect
+
+ADDITIONAL CSS PROPERTIES (beyond the 5 required):
+- color - Text colors throughout
+- font-size - Various font sizes for headings and text
+- font-weight - Bold text for headings and buttons
+- border - Borders on cards, forms, and other elements
+- border-radius - Rounded corners on buttons, cards, and form inputs
+- transition - Smooth animations on hover effects
+- transform - Scale and translate effects on cards and buttons
+- display - Flex layout for body structure
+- flex - Flex properties for responsive layout
+- background - Gradient background on hero section
+- border-left - Accent borders on blockquotes and list items
+
+JAVASCRIPT USAGE:
+JavaScript is used to add multiple interactive features to the website:
+1. Alert messages with random welcome messages when clicking the welcome button on the home page
+2. Dynamic project counter that displays the number of completed projects when clicked
+3. Form validation and submission handling with success/error messages on the contact page
+4. Recurring time interval that updates the "last updated" timestamp every minute
+5. Interactive hover effects on cards that change border colors
+6. Button click tracking and console logging
+7. Dynamic greeting that changes based on the time of day (morning/afternoon/evening)
+8. Smooth scrolling for navigation links
+
+BOOTSTRAP USAGE:
+Bootstrap is integrated throughout the website to provide:
+1. Responsive navigation bar with mobile toggle functionality (navbar, navbar-expand-lg, navbar-dark)
+2. Grid system for responsive layouts (container, row, col-md-*)
+3. Card components for displaying projects and information (card, card-body, card-header)
+4. Button styles with various color schemes (btn, btn-primary, btn-outline-primary)
+5. Form components with validation styling (form-group, form-control)
+6. Alert components for messages (alert, alert-info, alert-success)
+7. List group components for skills display (list-group, list-group-item)
+8. Responsive utilities for mobile and desktop views
+
+RESPONSIVE DESIGN:
+The website is designed to work on both mobile devices and desktop computers using:
+- Bootstrap's responsive grid system
+- CSS media queries for custom adjustments at smaller screen sizes
+- Mobile-first navigation with collapsible menu
+- Flexible card layouts that stack on mobile devices
+- Responsive font sizes that adjust for different screen sizes
+
+PAGES INCLUDED:
+1. index.html - Home page with hero section and overview
+2. about.html - About page with background and education information
+3. projects.html - Projects page showcasing completed work
+4. contact.html - Contact page with contact form and information
+
+All pages are interconnected through navigation links, allowing users to navigate from any page to any other page.
