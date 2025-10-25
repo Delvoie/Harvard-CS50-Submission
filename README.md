@@ -105,4 +105,5 @@ This repository documents my journey through CS50, from learning basic programmi
 
 ---
 
-**Note**: All code in this repository is my original work completed as part of Harvard's CS50 course. The course materials and problem sets are © Harvard University.
+**Note**: All code in this repository is my original work completed as part of Harvard's CS50 course. 
+© Harvard University.
